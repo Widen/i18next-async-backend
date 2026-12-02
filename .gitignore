@@ -1,6 +1,7 @@
 .vscode/
 node_modules/
 lib/
+.env*
 
 # Yarn
 .yarn/*
